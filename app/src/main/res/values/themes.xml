@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+
+    <!-- Main App Theme -->
+    <style name="Theme.RealityLens" parent="Theme.AppCompat.Light.NoActionBar">
+
+        <!-- Primary brand color -->
+        <item name="colorPrimary">#6200EE</item>
+        <item name="colorPrimaryDark">#3700B3</item>
+        <item name="colorAccent">#03DAC5</item>
+
+        <!-- Optional but safe defaults -->
+        <item name="android:statusBarColor">#3700B3</item>
+        <item name="android:navigationBarColor">#000000</item>
+
+    </style>
+
+</resources>
